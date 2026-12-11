@@ -30,6 +30,7 @@
 
 ## Cases & Produtos SaaS em Produção
 
+- **[Ivini Omnichannel](https://ominichannel.ivini.dev):** Plataforma SaaS multi-tenant de atendimento omnichannel 24/7 com Inteligência Artificial (Google Gemini e transcrição de áudio via Groq Whisper) e motor determinístico de agendamento sem conflitos via Redis, integrada ao WhatsApp (Evolution API), Instagram Direct e checkout transparente Mercado Pago.
 - **[Buxin](https://web.buxin.com.br):** Plataforma SaaS White Label para gestão de delivery e automação de pedidos para restaurantes e açaíterias, com painel Kanban em tempo real, cardápio digital customizável e pagamentos integrados via Stripe e PIX sem taxas de intermediação.
 - **[Reforcy](https://reforcy.com.br):** Plataforma SaaS para professores particulares e tutores que centraliza gestão de alunos, agenda semanal, geração de planos de aula e listas de exercícios com Inteligência Artificial, diário de classe, fluxo de caixa e lembretes automáticos via WhatsApp.
 - **[Portal de Clientes & Faturamento Ivini.dev](https://cliente.ivini.dev):** Sistema corporativo próprio para gestão de contratos digitais, homologação visual de sprints/entregas, chat técnico e checkout transparente (PIX e Cartão via Mercado Pago).

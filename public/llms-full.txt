@@ -12,7 +12,15 @@
 
 ## 2. Detalhamento Técnico dos Cases em Produção
 
-### 2.1. Buxin — SaaS White Label de Delivery (https://web.buxin.com.br)
+### 2.1. Ivini Omnichannel — SaaS Multi-Tenant de Atendimento Omnichannel & Agendamento com IA (https://ominichannel.ivini.dev)
+- **Problema Resolvido:** Negócios locais de serviços recorrentes perdem vendas por demora no atendimento via WhatsApp/Instagram, choques de horário em agendas manuais e alta taxa de no-show.
+- **Arquitetura & Funcionalidades:**
+  - **Motor Determinístico de Agendamento:** Cálculo de disponibilidade com locks atômicos no Redis e restrições de unicidade no MySQL para garantir zero agendamentos duplicados sob concorrência.
+  - **Agente de IA Omnichannel & Transbordo Humano:** Debounce versionado de 5s no Redis, transcrição nativa de áudio via Groq Whisper, tool calling estrito com Google Gemini e Live Inbox com estado `HUMAN_HANDOFF` para assumir conversas em tempo real.
+  - **Retenção & Faturamento:** Confirmações automáticas anti-no-show (24h e 2h), reativação de clientes inativos, personalização White-Label e assinaturas com checkout transparente via Mercado Pago.
+- **Stack:** PHP 8+, Laravel 13 (DDD), Nuxt 4, Vue.js, TailwindCSS, Google Gemini, Groq Whisper, Evolution API, Redis, MySQL, Docker, Traefik.
+
+### 2.2. Buxin — SaaS White Label de Delivery (https://web.buxin.com.br)
 - **Problema Resolvido:** Altas taxas de comissão cobradas por marketplaces tradicionais e falta de identidade própria no canal de vendas digital de restaurantes e açaíterias.
 - **Arquitetura & Funcionalidades:**
   - Multi-tenancy com personalização White Label em tempo real (cores, marca, domínio, adicionais de produtos).
@@ -21,7 +29,7 @@
   - Pagamentos online e assinaturas recorrentes integradas com Stripe e PIX automatizado via Webhooks.
 - **Stack:** PHP 8, Laravel, Vue.js, Nuxt.js, TailwindCSS, Docker, Stripe API, PIX, Cloud.
 
-### 2.2. Reforcy — SaaS de Gestão para Professores Particulares com IA (https://reforcy.com.br)
+### 2.3. Reforcy — SaaS de Gestão para Professores Particulares com IA (https://reforcy.com.br)
 - **Problema Resolvido:** Sobrecarga operacional e pedagógica de professores autônomos e tutores no planejamento de aulas, cobrança de mensalidades e comunicação com responsáveis.
 - **Arquitetura & Funcionalidades:**
   - **Planejamento Pedagógico com IA:** Geração automatizada de roteiros de aula em 4 etapas e listas de exercícios personalizadas com base no histórico e dificuldades de cada aluno.
@@ -29,7 +37,7 @@
   - **Gestão Financeira & Cobrança:** Dashboard de receitas esperadas vs. recebidas, taxa de adimplência e envio automatizado de lembretes e relatórios de evolução via WhatsApp.
 - **Stack:** PHP 8, Laravel, Nuxt.js, TailwindCSS, Inteligência Artificial Generativa, Automação WhatsApp, MySQL, Redis, Docker.
 
-### 2.3. Portal de Clientes & Faturamento Ivini.dev (https://cliente.ivini.dev)
+### 2.4. Portal de Clientes & Faturamento Ivini.dev (https://cliente.ivini.dev)
 - **Problema Resolvido:** Formalização contratual, transparência na homologação de software sob medida e agilidade no faturamento B2B.
 - **Arquitetura & Funcionalidades:**
   - Painel administrativo para cadastro de projetos, definição de escopo técnico, vínculo com repositórios GitHub e geração de faturas flexíveis (pagamento integral ou 50/50 por marco de entrega).
@@ -37,7 +45,7 @@
   - Checkout transparente integrado ao Mercado Pago (Cartão de Crédito com tokenização PCI-DSS e PIX com baixa automática em tempo real).
 - **Stack:** PHP 8, Laravel, Nuxt.js, TailwindCSS, API Mercado Pago, Docker, Traefik, MySQL.
 
-### 2.4. Ivini LeadBot — Prospecção B2B Automatizada & IA Híbrida (https://ivini-leads-bots.ivini.dev)
+### 2.5. Ivini LeadBot — Prospecção B2B Automatizada & IA Híbrida (https://ivini-leads-bots.ivini.dev)
 - **Problema Resolvido:** Prospecção comercial B2B manual, lenta e com baixa conversão para empresas locais que ainda não possuem presença digital estruturada.
 - **Arquitetura & Funcionalidades:**
   - **Extração Assíncrona:** Robôs em Python e Playwright realizam varredura segmentada por nicho e geolocalização no Google Maps, extraindo avaliações, telefone, endereço e presença digital.
@@ -45,7 +53,7 @@
   - **Abordagem Automatizada:** Pipeline de disparo em lote e gestão de conversas via WhatsApp integrado à Evolution API, orquestrado por filas Redis.
 - **Stack:** PHP 8, Laravel, Nuxt.js, Python, Playwright, Ollama, Groq Cloud, Evolution API, Redis Queues, Docker.
 
-### 2.5. Ajeita Cursos — Gerador de Cursos Estruturados com IA (https://ajeitacursos.com.br/)
+### 2.6. Ajeita Cursos — Gerador de Cursos Estruturados com IA (https://ajeitacursos.com.br/)
 - **Problema Resolvido:** Transformação rápida de materiais técnicos estáticos (PDFs, manuais e temas livres) em experiências de aprendizagem estruturadas.
 - **Arquitetura & Funcionalidades:**
   - Processamento de documentos PDF e temas via Google Gemini e Grok para geração automática de grade curricular, módulos, conteúdo de aulas e quizzes interativos de fixação.

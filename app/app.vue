@@ -53,7 +53,7 @@ const schemaData = {
         'height': 630
       },
       'datePublished': '2024-01-15T00:00:00-03:00',
-      'dateModified': '2026-10-30T10:30:00-03:00'
+      'dateModified': '2026-12-11T15:53:35-03:00'
     },
     {
       '@type': 'Person',
@@ -182,11 +182,25 @@ const schemaData = {
       '@id': 'https://ivini.dev/#portfolio',
       'name': 'Projetos & Cases SaaS em Produção — Ivini.dev',
       'itemListOrder': 'https://schema.org/ItemListOrderAscending',
-      'numberOfItems': 5,
+      'numberOfItems': 7,
       'itemListElement': [
         {
           '@type': 'ListItem',
           'position': 1,
+          'item': {
+            '@type': 'WebApplication',
+            'name': 'Ivini Omnichannel',
+            'url': 'https://ominichannel.ivini.dev',
+            'applicationCategory': 'BusinessApplication',
+            'operatingSystem': 'Web',
+            'image': 'https://ivini.dev/images/omnichannel-landing.webp',
+            'description': 'Plataforma SaaS multi-tenant de atendimento omnichannel 24/7 com Inteligência Artificial (Google Gemini e Groq Whisper) e motor determinístico de agendamento via Redis integrada ao WhatsApp e Instagram.',
+            'author': { '@id': 'https://ivini.dev/#person' }
+          }
+        },
+        {
+          '@type': 'ListItem',
+          'position': 2,
           'item': {
             '@type': 'WebApplication',
             'name': 'Buxin',
@@ -200,7 +214,7 @@ const schemaData = {
         },
         {
           '@type': 'ListItem',
-          'position': 2,
+          'position': 3,
           'item': {
             '@type': 'WebApplication',
             'name': 'Reforcy',
@@ -214,7 +228,7 @@ const schemaData = {
         },
         {
           '@type': 'ListItem',
-          'position': 3,
+          'position': 4,
           'item': {
             '@type': 'WebApplication',
             'name': 'Portal de Clientes & Faturamento Ivini.dev',
@@ -228,7 +242,7 @@ const schemaData = {
         },
         {
           '@type': 'ListItem',
-          'position': 4,
+          'position': 5,
           'item': {
             '@type': 'WebApplication',
             'name': 'Ivini LeadBot',
@@ -242,7 +256,7 @@ const schemaData = {
         },
         {
           '@type': 'ListItem',
-          'position': 5,
+          'position': 6,
           'item': {
             '@type': 'WebApplication',
             'name': 'Ajeita Cursos',
@@ -256,7 +270,7 @@ const schemaData = {
         },
         {
           '@type': 'ListItem',
-          'position': 6,
+          'position': 7,
           'item': {
             '@type': 'WebApplication',
             'name': 'Quiz Valorant',

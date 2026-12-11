@@ -111,6 +111,53 @@ import 'swiper/css/pagination'
 
 const projects = [
   {
+    id: 'ivini-omnichannel',
+    title: 'Ivini Omnichannel',
+    description: 'Plataforma SaaS multi-tenant de atendimento omnichannel 24/7 com Inteligência Artificial (Google Gemini e transcrição de áudio via Groq Whisper) e motor determinístico de agendamento sem conflitos via Redis, integrada ao WhatsApp (Evolution API), Instagram Direct e checkout transparente Mercado Pago.',
+    url: 'https://ominichannel.ivini.dev',
+    tags: [
+      'PHP / Laravel 13',
+      'Nuxt 4 / Vue.js',
+      'TailwindCSS',
+      'IA (Gemini & Groq)',
+      'WhatsApp & Instagram',
+      'Redis & MySQL',
+      'Docker & Traefik'
+    ],
+    images: [
+      {
+        src: '/images/omnichannel-landing.webp',
+        alt: 'Ivini Omnichannel - Plataforma SaaS de Atendimento Omnichannel com IA e Agendamento via WhatsApp',
+        subHtml: '<h4>Ivini Omnichannel - Landing Page & Simulação IA</h4><p>Apresentação da plataforma multi-tenant com atendimento automático 24h via WhatsApp, transcrição de áudio e agendamento sem choque de horário.</p>'
+      },
+      {
+        src: '/images/omnichannel-inbox.webp',
+        alt: 'Ivini Omnichannel - Live Inbox Omnichannel com Transbordo Humano',
+        subHtml: '<h4>Live Inbox Omnichannel</h4><p>Central de conversas em tempo real com status do agente de IA (BOT_ACTIVE) e botão de transbordo imediato para atendimento humano.</p>'
+      },
+      {
+        src: '/images/omnichannel-agenda.webp',
+        alt: 'Ivini Omnichannel - Agenda Multi-Profissional com Bloqueio Atômico Redis',
+        subHtml: '<h4>Agenda Multi-Profissional</h4><p>Cálculo determinístico de horários disponíveis por profissional com proteção contra agendamentos simultâneos via locks atômicos no Redis.</p>'
+      },
+      {
+        src: '/images/omnichannel-agente-ia.webp',
+        alt: 'Ivini Omnichannel - Configuração de Personalidade do Agente de Inteligência Artificial',
+        subHtml: '<h4>Personalidade & Prompt do Agente IA</h4><p>Customização de tom de voz, instruções do sistema (System Prompt) e palavras-chave de transbordo para atendente humano.</p>'
+      },
+      {
+        src: '/images/omnichannel-marca.webp',
+        alt: 'Ivini Omnichannel - Personalização White-Label de Tema e Logomarca',
+        subHtml: '<h4>Aparência & Marca White-Label</h4><p>Personalização da cor principal do tema e upload de logomarca por empresa dentro do ambiente multi-tenant.</p>'
+      },
+      {
+        src: '/images/omnichannel-planos.webp',
+        alt: 'Ivini Omnichannel - Assinaturas SaaS e Checkout Transparente Mercado Pago',
+        subHtml: '<h4>Planos & Checkout Transparente</h4><p>Seleção de periodicidade com desconto anual e pagamento integrado via PIX, Cartão e Boleto pelo Mercado Pago.</p>'
+      }
+    ]
+  },
+  {
     id: 'buxin',
     title: 'Buxin',
     description: 'Plataforma SaaS White Label para gestão de delivery e automação de pedidos para restaurantes e açaíterias, com acompanhamento Kanban em tempo real, cardápio digital customizável e painel financeiro.',

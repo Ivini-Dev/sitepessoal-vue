@@ -5,13 +5,18 @@
 >
   <url>
     <loc>https://ivini.dev/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://ivini.dev/og-image.jpg</image:loc>
       <image:title>Ivini.dev | Engenharia de Software de Alta Performance &amp; Sustentação de Legados</image:title>
       <image:caption>Consultoria em Engenharia de Software B2B e Desenvolvimento Full Stack Sênior em PHP, Laravel, Vue.js e Nuxt.js por Johnatan Ivini.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ivini.dev/images/omnichannel-landing.webp</image:loc>
+      <image:title>Ivini Omnichannel - Plataforma SaaS de Atendimento Omnichannel com IA e Agendamento</image:title>
+      <image:caption>Plataforma SaaS multi-tenant em Laravel 13 e Nuxt 4 para atendimento 24/7 via WhatsApp e Instagram com Google Gemini, Groq Whisper e agendamento atômico via Redis.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://ivini.dev/images/buxin-landing.webp</image:loc>
